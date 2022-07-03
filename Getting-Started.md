@@ -1,4 +1,4 @@
-# In order to get started with AdvancedSubclassingRedux, you need to:
+In order to get started with AdvancedSubclassingRedux, you need to:
 
 ***
 
@@ -8,7 +8,7 @@
 >* **[Windows]** AppData root at `C:\Users\(Your_User)\AppData\Roaming`
 >* **[Linux]** inside `~/.config` .
 
-## Congratulations. You now have an **Subclasses** folder in your Configs folder.  
+Congratulations. You now have an **Subclasses** folder in your Configs folder.  
 That's where we'll continue working.
 
 The subclasses folder originally has a **global** folder.  
